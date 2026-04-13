@@ -1,0 +1,7 @@
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+aiosqlite==0.20.0
+chromadb==0.5.23
+python-telegram-bot==21.9
+discord.py==2.4.0
+python-dotenv==1.0.1

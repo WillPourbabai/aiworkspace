@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.env
+*.pyc
+__pycache__/
+*.db
+*.db-wal
+*.db-shm
+logs/
+.superpowers/
+.claude/
